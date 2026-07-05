@@ -57,8 +57,8 @@ java-mini-projects/
 | # | Project | Concepts Used | Status |
 |---|---------|--------------|--------|
 | 04 | Library Management System | HashMap, File I/O, OOP Design | ✅ Complete |
-| 05 | Inventory Tracker | Collections, Generics, Sorting | 🔄 In Progress |
-| 06 | Student Management CRUD | JDBC, MySQL, SQL Queries from Java | 🔜 Upcoming |
+| 05 | Inventory Tracker | Collections, Generics, Sorting |  ✅ Complete |
+| 06 | Student Management CRUD | JDBC, MySQL, SQL Queries from Java | 🔄 In Progress |
 
 ---
 

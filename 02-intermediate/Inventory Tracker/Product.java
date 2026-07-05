@@ -1,3 +1,4 @@
+package inventorytracker;
 public class Product {
     private String productID = "";
     private String productName = "";

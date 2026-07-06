@@ -8,8 +8,10 @@
       <sourceFolder url="file://$MODULE_DIR$/01-basic/StudentGradeTracker" type="java-resource" />
       <sourceFolder url="file://$MODULE_DIR$/02-intermediate/Inventory Tracker" isTestSource="true" />
       <sourceFolder url="file://$MODULE_DIR$/02-intermediate/Library Management System" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-intermediate/StudentManagementCRUD" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="mysql-connector-j-9.7.0" level="project" />
   </component>
 </module>

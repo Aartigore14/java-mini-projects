@@ -66,9 +66,8 @@ java-mini-projects/
 
 | # | Project | Concepts Used | Status |
 |---|---------|--------------|--------|
-| 07 | JWT Auth Demo | Spring Security, JWT, Stateless Auth | 🔜 Upcoming |
-| 08 | Spring Boot REST API | Spring Boot 3.x, REST, JPA, PostgreSQL | 🔜 Upcoming |
-| 09 | Expense Tracker Fullstack | Spring Boot + React + MySQL + JWT | 🔜 Upcoming |
+| 07 | JWT Auth Demo | Spring Security, JWT, Stateless Auth | ✅ Complete  |
+| 09 | Expense Tracker Fullstack | Spring Boot + React + MySQL + JWT | ✅ Complete  |
 
 <br>
 
